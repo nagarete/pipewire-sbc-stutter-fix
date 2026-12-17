@@ -81,6 +81,8 @@ Each run is 60 seconds. A stall is a gap of more than 60 ms between packets sent
 | Bitpool fixed at 50 | 438, 465 | 0 |
 | Start at 47 and let PipeWire adjust it | 30 | 1, 0 |
 
+The logs and the script that counts the stalls are in [tests](tests/README.md).
+
 In the last test the stock codec kept repeating 47, 48, 49. The patched codec reached 53 and stayed there.
 
 ## Limits

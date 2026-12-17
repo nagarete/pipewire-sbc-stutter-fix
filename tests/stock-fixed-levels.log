@@ -1,0 +1,13 @@
+## pinned 49 17:15:15
+packets 2041 expected 3750 missing 45.6% bytes/pkt 685 gaps>60ms 508 sum 48.08s sampler late 0 cmds sent 0 cpu psi us 69453
+## pinned 48 17:16:29
+packets 2894 expected 3750 missing 22.8% bytes/pkt 663 gaps>60ms 7 sum 14.43s sampler late 0 cmds sent 11 cpu psi us 76129
+## pinned 50 17:17:43
+packets 2558 expected 3750 missing 31.8% bytes/pkt 699 gaps>60ms 438 sum 40.43s sampler late 0 cmds sent 0 cpu psi us 149434
+## pinned 49 17:18:58
+packets 2025 expected 3750 missing 46.0% bytes/pkt 686 gaps>60ms 514 sum 48.19s sampler late 0 cmds sent 0 cpu psi us 60679
+## pinned 48 17:20:13
+packets 3750 expected 3750 missing 0.0% bytes/pkt 675 gaps>60ms 0 sum 0.00s sampler late 0 cmds sent 0 cpu psi us 71944
+## pinned 50 17:21:27
+packets 2495 expected 3750 missing 33.5% bytes/pkt 698 gaps>60ms 465 sum 42.98s sampler late 0 cmds sent 0 cpu psi us 113188
+

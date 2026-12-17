@@ -1,0 +1,25 @@
+## new patch pinned 49 17:29:11 /t49/bluez5/libspa-codec-bluez5-sbc.so
+packets 4313
+bytes/pkt 595
+gaps>60ms 0 sum 0.00s sampler late 0 cmds sent 0 cpu psi us 
+levels: +49 -47 +48 +49 +49 +49 +49 +49 +49 +49 +49 +49 
+## new patch pinned 50 17:30:25 /t50/bluez5/libspa-codec-bluez5-sbc.so
+packets 4500
+bytes/pkt 586
+gaps>60ms 0 sum 0.00s sampler late 0 cmds sent 0 cpu psi us 
+levels: +50 +50 +50 +50 +50 +50 +50 +50 +50 +50 +50 +50 +50 
+## new patch start 47 17:31:40 /t47start/bluez5/libspa-codec-bluez5-sbc.so
+packets 4496
+bytes/pkt 609
+gaps>60ms 1 sum 0.06s sampler late 0 cmds sent 0 cpu psi us 
+levels: +48 +49 +50 +51 +52 +53 +53 +53 +53 +53 +53 +53 +53 +53 +53 +53 +53 +53 
+## stock start 47 17:32:54 /adapt/bluez5/libspa-codec-bluez5-sbc.so
+packets 3663
+bytes/pkt 671
+gaps>60ms 30 sum 2.68s sampler late 0 cmds sent 0 cpu psi us 
+levels: +48 +49 -47 +48 +49 -47 +48 +49 -47 +48 +49 -47 +48 +49 -47 +48 +49 -47 +48 
+## new patch start 47 17:34:08 /t47start/bluez5/libspa-codec-bluez5-sbc.so
+packets 4365
+bytes/pkt 619
+gaps>60ms 0 sum 0.00s sampler late 0 cmds sent 0 cpu psi us 
+levels: +48 +49 +50 +51 +52 +53 +53 +53 +53 +53 
