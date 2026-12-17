@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Starts WirePlumber with the patched codec, only on the PipeWire version it was built for.
+dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+version=$(pipewire --version 2>/dev/null | sed -n 's/^Linked with libpipewire //p')
+if [[ -n $version && $version == "$(cat "$dir/built-for" 2>/dev/null)" ]]; then
+  export SPA_PLUGIN_DIR="$dir:$(cat "$dir/plugin-dir")"
+else
+  echo "sbc-stutter-fix: built for another PipeWire version, using the stock codec. Run install.sh again."
+fi
+exec wireplumber "$@"

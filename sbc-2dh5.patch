@@ -1,0 +1,23 @@
+--- a/a2dp-codec-sbc.c
++++ b/a2dp-codec-sbc.c
+@@ -15,6 +15,9 @@
+ #include "rtp.h"
+ #include "media-codecs.h"
+ 
++/* 2-DH5 payload (679 bytes) minus the L2CAP header (4 bytes) */
++#define MAX_2DH5_SDU	675
++
+ #define MAX_FRAME_COUNT 16
+ 
+ struct impl {
+@@ -333,7 +336,9 @@
+ 
+ 	this->sbc.bitpool = SPA_CLAMP(bitpool, this->min_bitpool, this->max_bitpool);
+ 	this->codesize = sbc_get_codesize(&this->sbc);
+-	this->max_frames = (this->mtu - rtp_size) / sbc_get_frame_length(&this->sbc);
++	/* Keep the packet within one 2-DH5 baseband packet */
++	this->max_frames = (SPA_MIN(this->mtu, (size_t)MAX_2DH5_SDU) - rtp_size) /
++		sbc_get_frame_length(&this->sbc);
+ 	if (this->max_frames > 15)
+ 		this->max_frames = 15;
+ 	return this->sbc.bitpool;
